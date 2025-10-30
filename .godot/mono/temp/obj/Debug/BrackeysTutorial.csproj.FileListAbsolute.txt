@@ -1,0 +1,17 @@
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\BrackeysTutorial.deps.json
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\BrackeysTutorial.runtimeconfig.json
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\BrackeysTutorial.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\BrackeysTutorial.pdb
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.csproj.AssemblyReference.cache
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.GeneratedMSBuildEditorConfig.editorconfig
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.AssemblyInfoInputs.cache
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.AssemblyInfo.cs
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.csproj.CoreCompileInputs.cache
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\Brackeys.2961D10B.Up2Date
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\refint\BrackeysTutorial.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.pdb
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.genruntimeconfig.cache
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\ref\BrackeysTutorial.dll

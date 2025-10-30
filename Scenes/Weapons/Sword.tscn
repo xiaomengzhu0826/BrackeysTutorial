@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://fip34b5q6dpk"]
+
+[ext_resource type="PackedScene" uid="uid://cwlrcn1j3gq23" path="res://Assets/Equipment/sword_1handed.gltf" id="1_l482a"]
+
+[node name="Sword" type="Node3D"]
+transform = Transform3D(0.8498467, -0.52702993, 0, 0.52702993, 0.8498467, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="sword_1handed2" parent="." instance=ExtResource("1_l482a")]
+transform = Transform3D(0.6898769, -0.118617, 0, 0.118617, 0.6898769, 0, 0, 0, 0.7, 0, 0, 0)
