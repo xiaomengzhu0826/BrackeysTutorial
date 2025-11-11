@@ -15,3 +15,4 @@ D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\refint\Brack
 D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.pdb
 D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.genruntimeconfig.cache
 D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\ref\BrackeysTutorial.dll
+D:\Godot\GodotTutorials\BrackeysTutorial\.godot\mono\temp\obj\Debug\BrackeysTutorial.sourcelink.json

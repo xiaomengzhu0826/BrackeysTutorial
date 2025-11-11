@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://cp77ntx4f2k7u"]
+
+[ext_resource type="Environment" uid="uid://dvkpom6c52yov" path="res://Assets/Resources/environment_day_1.tres" id="1_encki"]
+[ext_resource type="PackedScene" uid="uid://deixeimnum3dp" path="res://Scenes/Player/Player.tscn" id="2_7t6so"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_tleh3"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 150.0
+dof_blur_far_transition = 250.0
+dof_blur_amount = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6jbvh"]
+albedo_color = Color(0.28045467, 0.2804547, 0.28045467, 1)
+
+[node name="LevelBase" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_encki")
+camera_attributes = SubResource("CameraAttributesPractical_tleh3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+shadow_enabled = true
+shadow_opacity = 0.8
+shadow_blur = 1.2
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="."]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008826256, 0.0132808685, 0.0042858124)
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_6jbvh")
+
+[node name="Player" parent="." instance=ExtResource("2_7t6so")]

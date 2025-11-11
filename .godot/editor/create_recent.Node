@@ -1,6 +1,11 @@
+Node3D
+Node
+Camera3D
+SpringArm3D
+CharacterBody3D
+CollisionShape3D
+ProtonScatter
 BoneAttachment3D
 AnimationPlayer
 CSGBox3D
 CSGCombiner3D
-Node3D
-Node

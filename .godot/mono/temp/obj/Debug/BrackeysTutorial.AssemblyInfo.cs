@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BrackeysTutorial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6113d32b1c1dd9cb012a5646cc0d86fc34f46a5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0615a03a8e7333acf1ccdcb8acef824cdc6b3905")]
 [assembly: System.Reflection.AssemblyProductAttribute("BrackeysTutorial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BrackeysTutorial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

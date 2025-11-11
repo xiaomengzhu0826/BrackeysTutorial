@@ -1,16 +1,76 @@
-[gd_scene load_steps=3 format=3 uid="uid://cp77ntx4f2k7u"]
+[gd_scene load_steps=18 format=3 uid="uid://q7ekyhy8hkoh"]
 
-[ext_resource type="PackedScene" uid="uid://deixeimnum3dp" path="res://Scenes/Player/Player.tscn" id="1_roxgl"]
+[ext_resource type="PackedScene" uid="uid://cp77ntx4f2k7u" path="res://Scenes/Levels/LevelBase.tscn" id="1_roxgl"]
+[ext_resource type="Script" uid="uid://wirt5s7fcpsv" path="res://addons/proton_scatter/src/scatter.gd" id="3_hxxv3"]
+[ext_resource type="Script" uid="uid://ks6yh5hfh3rc" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="4_dwuhe"]
+[ext_resource type="Script" uid="uid://b6xuyky4uojt2" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="5_cgrxd"]
+[ext_resource type="Script" uid="uid://b0ctkly0lvj8" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="6_5ti6n"]
+[ext_resource type="Script" uid="uid://cnp74ljyhync6" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="7_img5f"]
+[ext_resource type="Script" uid="uid://dkxi1r0xihmum" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="8_snyih"]
+[ext_resource type="Script" uid="uid://c1d4x0ow4n343" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="9_5u054"]
+[ext_resource type="Script" uid="uid://38ry1v7oc50d" path="res://addons/proton_scatter/src/scatter_item.gd" id="10_3xhpq"]
+[ext_resource type="Script" uid="uid://5iwv2vfsl6w1" path="res://addons/proton_scatter/src/scatter_shape.gd" id="11_uymm0"]
+[ext_resource type="Script" uid="uid://bo6gry1bf6a70" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="12_f045n"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6jbvh"]
-albedo_color = Color(0.28045467, 0.2804547, 0.28045467, 1)
+[sub_resource type="Resource" id="Resource_d8b5e"]
+script = ExtResource("6_5ti6n")
+amount = 15
+override_global_seed = true
+restrict_height = true
+reference_frame = 1
 
-[node name="LevelOne" type="Node3D"]
+[sub_resource type="Resource" id="Resource_hxxv3"]
+script = ExtResource("7_img5f")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(0, 360, 0)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
 
-[node name="CSGCombiner3D" type="CSGCombiner3D" parent="."]
+[sub_resource type="Resource" id="Resource_dwuhe"]
+script = ExtResource("8_snyih")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
 
-[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D"]
-size = Vector3(8.378662, 0.045898438, 6.727539)
-material = SubResource("StandardMaterial3D_6jbvh")
+[sub_resource type="Resource" id="Resource_cgrxd"]
+script = ExtResource("9_5u054")
+ray_offset = 5.0
+remove_points_on_miss = false
 
-[node name="Player" parent="." instance=ExtResource("1_roxgl")]
+[sub_resource type="Resource" id="Resource_5ti6n"]
+script = ExtResource("4_dwuhe")
+stack = Array[ExtResource("5_cgrxd")]([SubResource("Resource_d8b5e"), SubResource("Resource_hxxv3"), SubResource("Resource_dwuhe"), SubResource("Resource_cgrxd")])
+
+[sub_resource type="Resource" id="Resource_pnf6m"]
+script = ExtResource("12_f045n")
+size = Vector3(7.446639, 1, 7.962611)
+metadata/_custom_type_script = "uid://bo6gry1bf6a70"
+
+[node name="LevelOne" instance=ExtResource("1_roxgl")]
+
+[node name="CSGCombiner3D" parent="." index="2"]
+use_collision = true
+
+[node name="Player" parent="." index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6518804, 0)
+
+[node name="Enviroment" type="Node3D" parent="." index="4"]
+
+[node name="Plants" type="Node3D" parent="Enviroment" index="0"]
+
+[node name="ProtonScatter" type="Node3D" parent="Enviroment/Plants" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.078255, 0)
+script = ExtResource("3_hxxv3")
+modifier_stack = SubResource("Resource_5ti6n")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://wirt5s7fcpsv"
+
+[node name="ScatterItem" type="Node3D" parent="Enviroment/Plants/ProtonScatter" index="0"]
+script = ExtResource("10_3xhpq")
+path = "uid://dxxgwn31h075h"
+
+[node name="ScatterShape" type="Node3D" parent="Enviroment/Plants/ProtonScatter" index="1"]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, -0.5620364, 0)
+script = ExtResource("11_uymm0")
+shape = SubResource("Resource_pnf6m")

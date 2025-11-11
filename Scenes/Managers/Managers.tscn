@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6ijpg0vj377f"]
+
+[ext_resource type="Script" uid="uid://dlbief7qfqwjo" path="res://Scenes/Managers/Managers.cs" id="1_0mrj2"]
+[ext_resource type="Script" uid="uid://b4308b5b3scc2" path="res://Scenes/Managers/InputManager.cs" id="2_7ktwl"]
+
+[node name="Managers" type="Node"]
+script = ExtResource("1_0mrj2")
+
+[node name="InputManager" type="Node" parent="."]
+script = ExtResource("2_7ktwl")

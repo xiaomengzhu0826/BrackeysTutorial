@@ -1,1 +1,8 @@
 res://Scenes/Player/Player.tscn
+res://Assets/Resources/environment_day_1.tres
+res://Scenes/Managers/Managers.cs
+res://Scenes/Managers/Managers.tscn
+res://Config/Config.cs
+res://Scenes/Player/Player.cs
+res://Scenes/Managers/InputManager.cs
+res://Scenes/Levels/LevelOne.tscn
